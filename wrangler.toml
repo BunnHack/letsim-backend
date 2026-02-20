@@ -1,4 +1,4 @@
-name = "websim-ai-proxy"
+name = "letsim-backend"
 main = "ai-proxy.js"
 compatibility_date = "2024-01-01"
 
